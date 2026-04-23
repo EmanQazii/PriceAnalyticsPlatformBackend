@@ -4,10 +4,10 @@ import { authMiddleware } from "../middleware/auth";
 
 const router = express.Router();
 
-// GET /api/user/collection - Get user's collection
+// GET /api/user/collection - Get user's favorites
 router.get("/collection", authMiddleware, getCollection);
 
-// POST /api/user/collection - Toggle product in collection
+// POST /api/user/collection - Toggle product in favorites
 router.post("/collection", authMiddleware, toggleCollection);
 
 export default router;

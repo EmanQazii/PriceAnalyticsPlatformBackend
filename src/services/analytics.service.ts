@@ -15,7 +15,7 @@ export const getProductAnalytics = async (productId: string) => {
   const avg =
     priceValues.reduce((a, b) => a + b, 0) / priceValues.length;
 
-  // 📈 Trend logic
+  //  Trend logic
   let trend = "stable";
   if (priceValues.length >= 2) {
     const first = priceValues[0];
